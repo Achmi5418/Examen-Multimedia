@@ -1,0 +1,12 @@
+<resources>
+    <dimen name="espacio_pequeno">8dp</dimen>
+    <dimen name="espacio_medio">16dp</dimen>
+    <dimen name="espacio_grande">24dp</dimen>
+    <dimen name="imagen_lista">56dp</dimen>
+    <dimen name="imagen_formulario">160dp</dimen>
+    <dimen name="imagen_detalle">220dp</dimen>
+    <dimen name="radio_tarjeta">8dp</dimen>
+    <dimen name="radio_estado">12dp</dimen>
+    <dimen name="texto_estado">12sp</dimen>
+    <dimen name="texto_titulo_detalle">24sp</dimen>
+</resources>

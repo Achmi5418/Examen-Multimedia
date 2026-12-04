@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">TechSupport</string>
+    <string name="subtitulo_principal">Incidencias técnicas registradas</string>
+
+    <string name="titulo_nueva_incidencia">Nueva incidencia</string>
+    <string name="titulo_detalle_incidencia">Detalle de la incidencia</string>
+    <string name="accion_nueva_incidencia">Nueva incidencia</string>
+
+    <string name="hint_titulo">Título de la incidencia</string>
+    <string name="hint_equipo">Equipo o aula</string>
+    <string name="label_tipo">Tipo de incidencia</string>
+    <string name="hint_descripcion">Descripción</string>
+    <string name="label_descripcion">Descripción</string>
+
+    <string name="boton_fecha">Seleccionar fecha</string>
+    <string name="boton_hora">Seleccionar hora</string>
+    <string name="boton_seleccionar_imagen">Seleccionar imagen</string>
+    <string name="boton_guardar">Guardar incidencia</string>
+    <string name="seleccionar_imagen">Seleccionar imagen</string>
+
+    <string name="estado_pendiente">Pendiente</string>
+    <string name="estado_resuelta">Resuelta</string>
+    <string name="boton_marcar_resuelta">Marcar como resuelta</string>
+    <string name="boton_marcar_pendiente">Marcar como pendiente</string>
+
+    <string name="fecha_hora">%1$s · %2$s</string>
+    <string name="equipo_aula_valor">Equipo o aula: %1$s</string>
+    <string name="tipo_valor">Tipo: %1$s</string>
+    <string name="fecha_valor">Fecha: %1$s</string>
+    <string name="hora_valor">Hora: %1$s</string>
+
+    <string name="error_campos_obligatorios">Completa el título, el equipo o aula y la descripción</string>
+    <string name="error_fecha_hora">Selecciona la fecha y la hora</string>
+    <string name="error_imagen">Selecciona una imagen</string>
+
+    <string name="imagen_incidencia">Imagen de la incidencia</string>
+    <string name="imagen_seleccionada">Imagen seleccionada</string>
+
+    <string name="tipo_proyector">Proyector</string>
+    <string name="tipo_conexion">Conexión</string>
+    <string name="tipo_impresora">Impresora</string>
+    <string name="tipo_pantalla_digital">Pantalla digital</string>
+    <string name="tipo_software">Software</string>
+    <string name="tipo_periferico">Periférico</string>
+    <string name="tipo_monitor">Monitor</string>
+</resources>
